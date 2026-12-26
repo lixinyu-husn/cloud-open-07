@@ -1,0 +1,103 @@
+[
+  {
+    "name": "OneBot11 API",
+    "url": "https://raw.githubusercontent.com/botuniverse/onebot-11/master/api/public.md",
+    "http": 200,
+    "bytes": 14039,
+    "hits": {
+      "set_group_add_request": 3,
+      "加群": 6
+    },
+    "excerpts": [
+      "- [`set_group_add_request` 处理加群请求／邀请](#set_group_add_request-处理加群请求邀请)",
+      "| `reject_add_request` | boolean | `false` | 拒绝此人的加群请求 |",
+      "## `set_group_add_request` 处理加群请求／邀请",
+      "| `flag` | string | - | 加群请求的 flag（需从上报的数据中获得） |",
+      "| `join_time` | number (int32) | 加群时间戳 |"
+    ]
+  },
+  {
+    "name": "OneBot11 API list",
+    "url": "https://raw.githubusercontent.com/yuan71058/onebot-11/master/api/public.md",
+    "http": 200,
+    "bytes": 14039,
+    "hits": {
+      "set_group_add_request": 3,
+      "加群": 6
+    },
+    "excerpts": [
+      "- [`set_group_add_request` 处理加群请求／邀请](#set_group_add_request-处理加群请求邀请)",
+      "| `reject_add_request` | boolean | `false` | 拒绝此人的加群请求 |",
+      "## `set_group_add_request` 处理加群请求／邀请",
+      "| `flag` | string | - | 加群请求的 flag（需从上报的数据中获得） |",
+      "| `join_time` | number (int32) | 加群时间戳 |"
+    ]
+  },
+  {
+    "name": "send_group_join_request removed",
+    "url": "https://mknt.net/nt/api/send_group_join_request.html",
+    "http": 200,
+    "bytes": 535,
+    "hits": {
+      "send_group_join_request": 5
+    },
+    "excerpts": [
+      "<link rel=\"canonical\" href=\"https://mengka.net/api/send_group_join_request.html\">",
+      "<meta http-equiv=\"refresh\" content=\"0; url=/api/send_group_join_request.html\">",
+      "<script>location.replace(\"/api/send_group_join_request.html\" + location.hash)</script>",
+      "<p>页面已迁移至统一 Mengka 文档：<a href=\"/api/send_group_join_request.html\">/api/send_group_join_request.html</a></p>"
+    ]
+  },
+  {
+    "name": "NapCat README",
+    "url": "https://raw.githubusercontent.com/NapNeko/NapCatQQ/main/README.md",
+    "http": 200,
+    "bytes": 32,
+    "hits": {},
+    "excerpts": []
+  },
+  {
+    "name": "LLOneBot README",
+    "url": "https://raw.githubusercontent.com/LLOneBot/LLOneBot/main/README.md",
+    "http": 200,
+    "bytes": 708,
+    "hits": {},
+    "excerpts": []
+  },
+  {
+    "name": "yunqiao-qq README",
+    "url": "https://raw.githubusercontent.com/x86begin-c/yunqiao-qq/main/README.md",
+    "http": 200,
+    "bytes": 15808,
+    "hits": {
+      "加群": 4,
+      "风控": 1
+    },
+    "excerpts": [
+      "**个人 QQ 批量申请入群**　新版 Linux 和 Windows 托管账号可直接检查群名和入群问题，在财宝里确认一次。后台逐群提交，手机离开页面后仍会继续。需答题或明确失败的群可从「待手工处理」逐条核对。仅在收到本人入群通知或群名单核验后显示已入群。[查看操作步骤与限制](docs/guide.md#批量申请加群)",
+      "- **Icalingua++**　个人 QQ 号首次填写一次，手机扫码，无需密码、令牌或另装 NapCat。群成员可按筛选结果跨页全选，批量导入群号或按号查找每次最多 **100 项**。支持验证语替换和预检去重。确认后逐条提交，收到通知或同步名单后核验。上游对加群接口有风控提示，扫码和申请结果以 QQ 实际反馈为准。",
+      "- **批量申请加群**　粘贴群号或导入 UTF-8 单列 CSV、TXT。也可从旧名单勾选待提交项。Windows 托管 QQ 支持查看群名、逐群回答问题、跳过已加入、禁止加入和满员的群。",
+      "- 按当前 QQ 汇总待审好友、入群邀请、待提交与验证、未读消息。快捷入口直达批量加好友、批量加群、群发通知和自动规则。"
+    ]
+  },
+  {
+    "name": "web-qq README",
+    "url": "https://raw.githubusercontent.com/dengyie/web-qq/main/README.md",
+    "http": 200,
+    "bytes": 11635,
+    "hits": {},
+    "excerpts": []
+  },
+  {
+    "name": "QQ Bot FAQ",
+    "url": "https://bot.qq.com/wiki/bot_FAQ/",
+    "http": 200,
+    "bytes": 36056,
+    "hits": {
+      "加群": 1
+    },
+    "excerpts": [
+      "个人主体的机器人如需添加群聊，机器人创建者可直接添加自己是群主/管理员身份的群聊 (升级最新版移动QQ添加)。<br>"
+    ]
+  }
+]

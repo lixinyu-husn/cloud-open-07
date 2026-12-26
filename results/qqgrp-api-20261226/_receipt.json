@@ -1,0 +1,28 @@
+{
+  "id": "qqgrp-api-20261226",
+  "status": "ok",
+  "started_at": "2026-12-26T02:38:13+00:00",
+  "finished_at": "2026-12-26T02:38:18+00:00",
+  "duration_sec": 4.32,
+  "runner": "github-actions",
+  "runner_os": "posix",
+  "payload": {
+    "type": "python",
+    "keys": [
+      "entry",
+      "files"
+    ]
+  },
+  "files": [
+    {
+      "path": "api_probe.json",
+      "bytes": 4406
+    },
+    {
+      "path": "api_probe.py",
+      "bytes": 2349
+    }
+  ],
+  "stdout_tail": "OneBot11 API 200 {'set_group_add_request': 3, '加群': 6}\nOneBot11 API list 200 {'set_group_add_request': 3, '加群': 6}\nsend_group_join_request removed 200 {'send_group_join_request': 5}\nNapCat README 200 {}\nLLOneBot README 200 {}\nyunqiao-qq README 200 {'加群': 4, '风控': 1}\nweb-qq README 200 {}\nQQ Bot FAQ 200 {'加群': 1}\nDONE -> /home/runner/work/cloud-open-07/cloud-open-07/results/qqgrp-api-20261226/api_probe.json\n",
+  "exit_code": 0
+}
