@@ -1,0 +1,23 @@
+{
+  "id": "v52-51",
+  "status": "failed",
+  "started_at": "2026-12-30T03:32:25+00:00",
+  "finished_at": "2026-12-30T03:32:25+00:00",
+  "duration_sec": 0.07,
+  "runner": "github-actions",
+  "runner_os": "posix",
+  "payload": {
+    "type": "python",
+    "keys": [
+      "code"
+    ]
+  },
+  "files": [
+    {
+      "path": "job.py",
+      "bytes": 10899
+    }
+  ],
+  "stdout_tail": "\n[stderr]\nTraceback (most recent call last):\n  File \"/home/runner/work/cloud-open-07/cloud-open-07/results/v52-51/job.py\", line 199, in <module>\n    SPEC = {\"domain\": \"software_ustc_mirror\", \"category\": \"software\", \"base\": \"https://mirrors.ustc.edu.cn/\", \"kind\": \"html_regex\", \"path\": \"\", \"regex\": \"href=\\\"([A-Za-z0-9_.+-]+)/\\\"\", \"fields\": {}, \"queries\": [\"mirror\"], \"pages\": 1, \"cloud\": true, \"bot\": false, \"prefix\": \"https://mirrors.ustc.edu.cn/\", \"opts\": {}, \"note\": \"v51 403，云端重试\"}\n                                                                                                                                                                                                                                                   ^^^^\nNameError: name 'true' is not defined. Did you mean: 'True'?\n",
+  "exit_code": 1
+}
