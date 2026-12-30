@@ -6,7 +6,7 @@
  "repo": "lixinyu-husn/cloud-open-07",
  "status": "alive",
  "source": "cloud",
- "at": "2026-12-30T03:43:30+00:00",
+ "at": "2026-12-30T03:45:24+00:00",
  "runner_os": "ubuntu-latest",
  "triangle_size": 3,
  "guardians_per_project": 60,
@@ -339,11 +339,6 @@
    "new_tasks": [
     "CLOUD:guardian-fresh-check"
    ]
-  },
-  {
-   "type": "triad_sibling",
-   "target": "C",
-   "result": "cooldown"
   },
   {
    "type": "cross_triangle",
