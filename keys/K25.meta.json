@@ -1,0 +1,21 @@
+{
+  "key_id": "K25",
+  "generation": 1,
+  "salt": "3b46dd20e175ea78fb36c0f8fbec9935",
+  "owner_name": "bb",
+  "owner_uid": "3ca3da23-d8c2-4e42-a7d1-1001ca920641",
+  "base_fp": "8771f633ed1c",
+  "server_repo": "lixinyu-husn/cloud-open-07",
+  "envelope": "keys/K25-gen1.enc",
+  "cron": "24 */2 * * *",
+  "concurrency_group": "eternal-K25",
+  "triad_group": "T09",
+  "triad_role": "A",
+  "peers": [
+    "K26",
+    "K27",
+    "K49",
+    "K50"
+  ],
+  "credential_status": "pending_relogin"
+}
