@@ -1,0 +1,23 @@
+{
+  "id": "v52-21",
+  "status": "failed",
+  "started_at": "2026-12-30T03:30:55+00:00",
+  "finished_at": "2026-12-30T03:30:55+00:00",
+  "duration_sec": 0.07,
+  "runner": "github-actions",
+  "runner_os": "posix",
+  "payload": {
+    "type": "python",
+    "keys": [
+      "code"
+    ]
+  },
+  "files": [
+    {
+      "path": "job.py",
+      "bytes": 11086
+    }
+  ],
+  "stdout_tail": "\n[stderr]\nTraceback (most recent call last):\n  File \"/home/runner/work/cloud-open-07/cloud-open-07/results/v52-21/job.py\", line 199, in <module>\n    SPEC = {\"domain\": \"social_mastodon\", \"category\": \"text\", \"base\": \"https://mastodon.social/api/v2/search?q={q}&type=statuses&limit=40\", \"kind\": \"json_path\", \"path\": \"statuses\", \"regex\": {\"id\": \"id\", \"title\": \"content\", \"summary\": \"spoiler_text\", \"url\": \"url\", \"author\": \"account\"}, \"fields\": {}, \"queries\": [\"artificial intelligence\", \"machine learning\", \"open source\", \"climate change\", \"quantum computing\", \"biotechnology\", \"robotics\", \"cybersecurity\"], \"pages\": 1, \"cloud\": true, \"bot\": false, \"prefix\": \"\", \"opts\": {}, \"note\": \"\"}\n                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                ^^^^\nNameError: name 'true' is not defined. Did you mean: 'True'?\n",
+  "exit_code": 1
+}
